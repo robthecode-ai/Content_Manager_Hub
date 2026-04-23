@@ -1,0 +1,49 @@
+:root {
+  font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #edf3ff;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(108, 168, 255, 0.24), transparent 28%),
+    radial-gradient(circle at 85% 18%, rgba(141, 220, 255, 0.16), transparent 22%),
+    linear-gradient(180deg, #0b1020 0%, #070a12 52%, #04070d 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(circle at center, black, transparent 78%);
+  pointer-events: none;
+}
+
+#root {
+  min-height: 100vh;
+  display: grid;
+  align-items: start;
+  padding-bottom: 24px;
+}
+
+a {
+  text-decoration: none;
+}
